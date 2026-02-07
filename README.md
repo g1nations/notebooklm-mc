@@ -1,3 +1,4 @@
+# https://github.com/wonseokjung/notebooklm-mcp respository를 가져온 데이터 입니다. 
 # Connect AI LAB 제이 AI 멘토: 1인 기업 수익화 정석
 
 <img src="docs/media/jay_profile.jpg" width="300" alt="Jay Profile" />
